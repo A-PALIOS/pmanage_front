@@ -1,0 +1,9 @@
+.pink-button:focus{
+    box-shadow: 0 0 0 2px #1c2127, 0 0 0 4px rgb(179 19 133 / 70%), 0 1px 2px 0 rgba(0, 0, 0, 0);
+}
+.red-button:focus{
+    box-shadow: 0 0 0 2px #1c2127, 0 0 0 4px rgb(150 0 0 / 70%), 0 1px 2px 0 rgba(0, 0, 0, 0);
+}
+.green-button:focus{
+    box-shadow: 0 0 0 2px #1c2127, 0 0 0 4px rgb(29 177 18 / 70%), 0 1px 2px 0 rgba(0, 0, 0, 0);
+}
